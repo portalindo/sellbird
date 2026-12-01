@@ -1,0 +1,24 @@
+{
+  "name": "sellbird",
+  "owner": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "metadata": {
+    "description": "Sellbird: open-source outbound sales playbook for Claude Code.",
+    "homepage": "https://github.com/portalindo/sellbird"
+  },
+  "plugins": [
+    {
+      "name": "sellbird",
+      "source": "./plugins/sellbird",
+      "description": "Outbound sales playbook (cold email, qualification, objections, offers). Run the full engine from the README.",
+      "category": "sales",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/sellbird"
+    }
+  ]
+}

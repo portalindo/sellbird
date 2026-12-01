@@ -1,0 +1,17 @@
+{
+  "name": "sellbird",
+  "description": "Sellbird's outbound sales playbook as a Claude skill. The full outreach engine is installed separately; see the README.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/sellbird",
+  "repository": "https://github.com/portalindo/sellbird",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "sales",
+    "outreach",
+    "cold-email",
+    "prospecting"
+  ]
+}
