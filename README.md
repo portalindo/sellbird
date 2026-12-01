@@ -38,6 +38,17 @@ It runs on your own machine, and by default nothing goes out until you approve i
 
 <sub>The demo data is invented: "Bookwell" selling online booking to roofers, dental practices and HVAC shops, on `.test` domains.</sub>
 
+## Install the sales playbook as a Claude Code plugin
+
+This repo ships a plugin marketplace with Sellbird's sales playbook, so Claude can use it in any session:
+
+```
+/plugin marketplace add portalindo/sellbird
+/plugin install sellbird@sellbird
+```
+
+The plugin only carries the playbook (the same files the agents load). It does not install the outreach engine or register its MCP server, which can send email. For that, follow "Let Claude set it up" below, then run `sellbird mcp install claude`, which shows the change before it applies it. After changing `skills/`, run `python3 scripts/build-claude-marketplace.py --repo portalindo/sellbird` to regenerate the plugin, and `--check` to verify it.
+
 ## What it does
 
 Sellbird is a pipeline you can run end to end, or stop at any step.
